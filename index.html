@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>La Gazelle d’Or</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!--My nav-->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+  <div class="container">
+
+    <a class="navbar-brand brand-name" href="#">
+      <i class="fa-solid fa-utensils brand-icon"></i>
+      La Gazelle <span class="gold">d'Or</span>
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu-section">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">À propos de nous</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--My hero-->
+<section id="accueil" class="hero">
+  <img src="hero.jpg" class="hero-bg">
+  <div class="hero-box">
+    <h1>Bienvenue chez <span class="gold">La Gazelle d'Or</span></h1>
+    <p>⭐ Restaurant gastronomique 5 étoiles ⭐</p>
+    <a href="#menu-section" class="btn-gold">Voir le Menu</a>
+  </div>
+</section>
+<!--My Menu-->
+<section id="menu-section"  class="menu-section py-5">
+  <div class="container">
+    <h2 class="section-title mb-4">Notre Menu</h2>
+    <h1>Entrées</h1>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="salad.jpg" alt="Salade César">
+          <div class="menu-info">
+            <h3>Salade César</h3>
+            <p>Salade fraîche avec poulet grillé.</p>
+            <button class="price-btn">600 DA</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="soup.jpg" alt="Soupe">
+          <div class="menu-info">
+            <h3>Soupe Méditerranéenne</h3>
+            <p>Soupe chaude aux poissons et légumes frais.</p>
+            <button class="price-btn">500 DA</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="bou.jpg" alt="Bourak">
+          <div class="menu-info">
+            <h3>Bourak</h3>
+            <p>Bourak aux crevettes et crème fromagère.</p>
+            <button class="price-btn">200 DA</button>
+          </div>
+        </div>
+      </div>
+      <h1>Plats principaux</h1>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="rech.jpg" alt="Rechta">
+          <div class="menu-info">
+            <h3>Rechta</h3>
+            <p>Rechta avec Poulet et légumes sauce blanche .</p>
+            <button class="price-btn">2000 DA</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="zit.jpg" alt="tajine">
+          <div class="menu-info">
+            <h3>Tajine Zitoun</h3>
+            <p>Tajine Poulet Citron Confit Olives.</p>
+            <button class="price-btn">1500 DA</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="fil.jpg" alt="Filet Mignon Boursin">
+          <div class="menu-info">
+            <h3>Filet Mignon Boursin</h3>
+            <p>Blanquette de Filet Mignon de Porc aux Champignons Gourmande.</p>
+            <button class="price-btn">1800 DA</button>
+          </div>
+        </div>
+      </div>
+      <h1>Desserts</h1>
+    <div class="row g-4 desserts-row">
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="tira.jpg" alt="Tiramisu">
+          <div class="menu-info">
+            <h3>Tiramisu</h3>
+            <p>Dessert italien au café et Nutella.</p>
+            <button class="price-btn">350 DA</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="mi.jpg" alt="creme">
+          <div class="menu-info">
+            <h3>Mini Crème Brûlée Cheesecakes</h3>
+            <p>cheesecake recouvert d'une croûte de sucre caramélisé.</p>
+            <button class="price-btn">600 DA</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="menu-card">
+          <img src="entro.jpg" alt="entremet">
+          <div class="menu-info">
+            <h3>entremet vanille</h3>
+            <p>entremet vanille avec pommes Caramélisées et Mousse au Caramel.</p>
+            <button class="price-btn">600 DA</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="about" class="about-section py-5">
+  <div class="container">
+    <h1 class="section-title mb-4">À propos de nous</h1>
+    <div class="about-grid">
+      <div class="about-image">
+        <img src="about.jpg" alt="Notre restaurant">
+      </div>
+      <div class="about-text">
+        <p>
+          La Gazelle d’Or est un restaurant raffiné qui propose une cuisine
+          traditionnelle et moderne, préparée avec des ingrédients frais et
+          de qualité. Notre objectif est d’offrir une expérience culinaire
+          chaleureuse et élégante à nos clients.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<hr>
+<section id="contact" class="contact-section py-5">
+  <div class="container">
+    <h1 class="section-title mb-4">Contactez-nous</h1>
+    <form>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Nom</label>
+          <input type="text" class="form-control" placeholder="Votre nom">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Prénom</label>
+          <input type="text" class="form-control" placeholder="Votre prénom">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="exemple@email.com">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Téléphone</label>
+          <input type="tel" class="form-control" placeholder="+213 ...">
+        </div>
+        <div class="col-12">
+          <label class="form-label">Sujet</label>
+          <select class="form-select">
+            <option selected>Choisissez un sujet</option>
+            <option>Réservation</option>
+            <option>Commande</option>
+            <option>Événement</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="col-12">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" rows="4"
+            placeholder="Votre message..."></textarea>
+        </div>
+        <div class="col-12 text-center">
+          <button type="submit" class="btn btn-dark px-5 mt-3">
+            Envoyer le message
+          </button>
+        </div>
+
+      </div>
+    </form>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer-content">
+    
+    <div class="footer-left">
+      <h4>La Gazelle d'Or</h4>
+      <p>Restaurant gastronomique</p>
+      <p>📍 Alger, Algérie</p>
+      <p>📞 +213 555 123 456</p>
+    </div>
+    <div class="footer-right">
+      <p>Suivez-nous :</p>
+      <a href="#">Facebook : La Gazelle D'or</a>
+      <a href="#">Instagram : Gazelle__d'or</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2025 La Gazelle d'Or – Tous droits réservés
+  </div>
+</footer>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
